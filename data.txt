@@ -1,0 +1,119 @@
+### Diabetes
+Definition: A chronic disease where blood sugar levels are too high due to insulin problems.
+Symptoms: Frequent urination, excessive thirst, fatigue, blurred vision, slow healing wounds.
+Causes: Insulin resistance, genetics, obesity, unhealthy lifestyle.
+Treatment: Insulin therapy, medications, healthy diet, regular exercise.
+
+### Hypertension
+Definition: A condition where blood pressure is consistently high, increasing risk of heart disease.
+Symptoms: Headache, dizziness, often no symptoms (silent condition).
+Causes: Stress, obesity, high salt intake, lack of exercise.
+Treatment: Lifestyle changes, reduced salt intake, medications.
+
+### Fever
+Definition: A temporary rise in body temperature due to infection.
+Symptoms: Sweating, chills, headache, muscle pain.
+Causes: Viral or bacterial infections.
+Treatment: Rest, hydration, paracetamol.
+
+### Typhoid
+Definition: A bacterial infection caused by Salmonella typhi.
+Symptoms: High fever, stomach pain, weakness, loss of appetite.
+Causes: Contaminated food and water.
+Treatment: Antibiotics, hydration.
+
+### Malaria
+Definition: A mosquito-borne disease caused by parasites.
+Symptoms: Fever, chills, sweating, headache.
+Causes: Infection through mosquito bites.
+Treatment: Antimalarial drugs.
+
+### Asthma
+Definition: A chronic condition where airways become inflamed and narrow.
+Symptoms: Wheezing, shortness of breath, chest tightness.
+Causes: Allergies, pollution, genetics.
+Treatment: Inhalers, medications, avoiding triggers.
+
+### Tuberculosis
+Definition: A bacterial infection affecting lungs.
+Symptoms: Persistent cough, weight loss, night sweats.
+Causes: Mycobacterium tuberculosis bacteria.
+Treatment: Long-term antibiotics.
+
+### Pneumonia
+Definition: Infection that inflames air sacs in lungs.
+Symptoms: Cough, fever, difficulty breathing.
+Causes: Bacteria, viruses, fungi.
+Treatment: Antibiotics, rest, fluids.
+
+### COVID-19
+Definition: Viral infection caused by coronavirus.
+Symptoms: Fever, cough, fatigue, loss of smell.
+Causes: Virus transmission via droplets.
+Treatment: Supportive care, antivirals.
+
+### Dengue
+Definition: Mosquito-borne viral disease.
+Symptoms: Fever, joint pain, rash.
+Causes: Dengue virus infection.
+Treatment: Fluids, rest.
+
+### Cholera
+Definition: Severe diarrheal disease.
+Symptoms: Watery diarrhea, dehydration.
+Causes: Contaminated water.
+Treatment: Oral rehydration, antibiotics.
+
+### Migraine
+Definition: Severe headache disorder.
+Symptoms: Throbbing pain, nausea, sensitivity to light.
+Causes: Stress, hormonal changes.
+Treatment: Pain relievers, rest.
+
+### Anemia
+Definition: Condition with low red blood cells.
+Symptoms: Fatigue, weakness, pale skin.
+Causes: Iron deficiency, poor nutrition.
+Treatment: Iron supplements, diet.
+
+### Cancer
+Definition: Uncontrolled growth of abnormal cells.
+Symptoms: Weight loss, fatigue, lumps.
+Causes: Genetic mutations.
+Treatment: Chemotherapy, radiation, surgery.
+
+### Arthritis
+Definition: Inflammation of joints.
+Symptoms: Pain, stiffness, swelling.
+Causes: Aging, autoimmune conditions.
+Treatment: Medication, therapy.
+
+### Depression
+Definition: Mental health disorder affecting mood.
+Symptoms: Sadness, loss of interest, fatigue.
+Causes: Stress, chemical imbalance.
+Treatment: Therapy, medication.
+
+### Kidney Stones
+Definition: Hard mineral deposits in kidneys.
+Symptoms: Severe pain, blood in urine.
+Causes: Dehydration, mineral imbalance.
+Treatment: Fluids, medication, surgery.
+
+### Gastritis
+Definition: Inflammation of stomach lining.
+Symptoms: Pain, nausea, bloating.
+Causes: Infection, alcohol, stress.
+Treatment: Antacids, medication.
+
+### Ulcer
+Definition: Open sore in stomach lining.
+Symptoms: Burning stomach pain.
+Causes: H. pylori infection.
+Treatment: Antibiotics, acid reducers.
+
+### Obesity
+Definition: Excess body fat affecting health.
+Symptoms: Weight gain, fatigue.
+Causes: Poor diet, inactivity.
+Treatment: Diet, exercise, lifestyle changes.
